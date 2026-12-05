@@ -6,9 +6,9 @@
   "source": "github-public-contribution-calendar",
   "privacy": "Published daily aggregates only. No private repository details requested.",
   "stats": {
-    "all_time": 2251,
-    "last_365": 2244,
-    "active_days_365": 104,
+    "all_time": 2286,
+    "last_365": 2279,
+    "active_days_365": 105,
     "days": [
       [
         "2025-12-06",
@@ -1460,22 +1460,22 @@
       ],
       [
         "2026-12-03",
-        68
+        70
       ],
       [
         "2026-12-04",
-        26
+        46
       ],
       [
         "2026-12-05",
-        0
+        13
       ]
     ],
     "first_contribution": "2023-08-05",
     "streak": {
-      "current": 5,
+      "current": 6,
       "current_start": "2026-11-30",
-      "current_end": "2026-12-04",
+      "current_end": "2026-12-05",
       "longest": 16,
       "longest_start": "2026-08-30",
       "longest_end": "2026-09-14"
@@ -1669,8 +1669,8 @@
   "visibility": {
     "aggregate_calendar": "public-calendar-retained",
     "anonymous_private_counts_reported": true,
-    "restricted_contributions_all_time": 1265,
-    "public_calendar_all_time": 2251,
-    "aggregate_calendar_all_time": 2243
+    "restricted_contributions_all_time": 1300,
+    "public_calendar_all_time": 2286,
+    "aggregate_calendar_all_time": 2278
   }
 }
