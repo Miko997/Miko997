@@ -1,19 +1,15 @@
 {
   "schema_version": 3,
   "login": "Miko997",
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "account_created": "2023-08-05",
   "source": "github-public-contribution-calendar",
   "privacy": "Published daily aggregates only. No private repository details requested.",
   "stats": {
-    "all_time": 2335,
-    "last_365": 2328,
-    "active_days_365": 105,
+    "all_time": 2346,
+    "last_365": 2339,
+    "active_days_365": 106,
     "days": [
-      [
-        "2025-12-06",
-        0
-      ],
       [
         "2025-12-07",
         0
@@ -1469,13 +1465,17 @@
       [
         "2026-12-05",
         62
+      ],
+      [
+        "2026-12-06",
+        11
       ]
     ],
     "first_contribution": "2023-08-05",
     "streak": {
-      "current": 6,
+      "current": 7,
       "current_start": "2026-11-30",
-      "current_end": "2026-12-05",
+      "current_end": "2026-12-06",
       "longest": 16,
       "longest_start": "2026-08-30",
       "longest_end": "2026-09-14"
@@ -1669,8 +1669,8 @@
   "visibility": {
     "aggregate_calendar": "public-calendar-retained",
     "anonymous_private_counts_reported": true,
-    "restricted_contributions_all_time": 1349,
-    "public_calendar_all_time": 2335,
-    "aggregate_calendar_all_time": 2327
+    "restricted_contributions_all_time": 1360,
+    "public_calendar_all_time": 2346,
+    "aggregate_calendar_all_time": 2338
   }
 }
