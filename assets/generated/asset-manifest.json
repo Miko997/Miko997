@@ -2,6 +2,21 @@
   "schema_version": 1,
   "generations": [
     {
+      "fingerprint": "7ac7bda1b515",
+      "files": [
+        "contribution-core--7ac7bda1b515.svg",
+        "contribution-core-static--7ac7bda1b515.svg",
+        "contribution-core-mobile--7ac7bda1b515.svg",
+        "contribution-core-mobile-static--7ac7bda1b515.svg",
+        "ecosystem-newton--7ac7bda1b515.svg",
+        "ecosystem-mujoco--7ac7bda1b515.svg",
+        "ecosystem-openusd--7ac7bda1b515.svg",
+        "ecosystem-ros2--7ac7bda1b515.svg",
+        "ecosystem-rviz--7ac7bda1b515.svg",
+        "ecosystem-ros-perception--7ac7bda1b515.svg"
+      ]
+    },
+    {
       "fingerprint": "ae8779cce5f9",
       "files": [
         "contribution-core--ae8779cce5f9.svg",
@@ -29,21 +44,6 @@
         "ecosystem-ros2--4401a1e7d0ef.svg",
         "ecosystem-rviz--4401a1e7d0ef.svg",
         "ecosystem-ros-perception--4401a1e7d0ef.svg"
-      ]
-    },
-    {
-      "fingerprint": "27f845a75258",
-      "files": [
-        "contribution-core--27f845a75258.svg",
-        "contribution-core-static--27f845a75258.svg",
-        "contribution-core-mobile--27f845a75258.svg",
-        "contribution-core-mobile-static--27f845a75258.svg",
-        "ecosystem-newton--27f845a75258.svg",
-        "ecosystem-mujoco--27f845a75258.svg",
-        "ecosystem-openusd--27f845a75258.svg",
-        "ecosystem-ros2--27f845a75258.svg",
-        "ecosystem-rviz--27f845a75258.svg",
-        "ecosystem-ros-perception--27f845a75258.svg"
       ]
     }
   ]
