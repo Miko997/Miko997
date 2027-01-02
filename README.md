@@ -6,22 +6,22 @@
 </picture>
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="./assets/generated/contribution-core-mobile-static--19bc813684ef.svg" />
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/generated/contribution-core-static--19bc813684ef.svg" />
-  <source media="(max-width: 600px)" srcset="./assets/generated/contribution-core-mobile--19bc813684ef.svg" />
-  <img src="./assets/generated/contribution-core--19bc813684ef.svg" width="100%" alt="5,962 GitHub contributions from 2026-01-02 to 2027-01-01; current contribution streak 14 days" />
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="./assets/generated/contribution-core-mobile-static--8ac146740e1f.svg" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/generated/contribution-core-static--8ac146740e1f.svg" />
+  <source media="(max-width: 600px)" srcset="./assets/generated/contribution-core-mobile--8ac146740e1f.svg" />
+  <img src="./assets/generated/contribution-core--8ac146740e1f.svg" width="100%" alt="6,026 GitHub contributions from 2026-01-03 to 2027-01-02; current contribution streak 15 days" />
 </picture>
 
 ## Open source
 
 <!-- IMPACT:START -->
 <p>
-<a href="https://github.com/newton-physics/newton/pull/4205"><img src="./assets/generated/ecosystem-newton--19bc813684ef.svg" width="126" height="58" alt="Newton Physics — GPU benchmarks for full and partial simulation resets" title="GPU benchmarks for full and partial simulation resets" /></a>
-<a href="https://github.com/google-deepmind/mujoco/commit/76e31d377ed4718366431b947720aea837d94ea5"><img src="./assets/generated/ecosystem-mujoco--19bc813684ef.svg" width="126" height="58" alt="MuJoCo — URDF inertia regression coverage across recompilation and XML round trips" title="URDF inertia regression coverage across recompilation and XML round trips" /></a>
-<a href="https://github.com/PixarAnimationStudios/OpenUSD/commit/581fa24e8c887346f14e7edb5f3e88fb1fe33372"><img src="./assets/generated/ecosystem-openusd--19bc813684ef.svg" width="126" height="58" alt="OpenUSD — Hydra scene-index prefixing for absolute and membership path expressions" title="Hydra scene-index prefixing for absolute and membership path expressions" /></a>
-<a href="https://github.com/ros2/rclcpp/pull/3294"><img src="./assets/generated/ecosystem-ros2--19bc813684ef.svg" width="126" height="58" alt="ROS 2 — Wait-set ownership on failed removal" title="Wait-set ownership on failed removal" /></a>
-<a href="https://github.com/ros2/rviz/pull/1891"><img src="./assets/generated/ecosystem-rviz--19bc813684ef.svg" width="126" height="58" alt="RViz — Keyboard event routing after native render-window interaction" title="Keyboard event routing after native render-window interaction" /></a>
-<a href="https://github.com/ros-perception/point_cloud_transport/pull/198"><img src="./assets/generated/ecosystem-ros-perception--19bc813684ef.svg" width="126" height="58" alt="ROS Perception — Caller transport defaults and existing parameter declarations" title="Caller transport defaults and existing parameter declarations" /></a>
+<a href="https://github.com/newton-physics/newton/pull/4205"><img src="./assets/generated/ecosystem-newton--8ac146740e1f.svg" width="126" height="58" alt="Newton Physics — GPU benchmarks for full and partial simulation resets" title="GPU benchmarks for full and partial simulation resets" /></a>
+<a href="https://github.com/google-deepmind/mujoco/commit/76e31d377ed4718366431b947720aea837d94ea5"><img src="./assets/generated/ecosystem-mujoco--8ac146740e1f.svg" width="126" height="58" alt="MuJoCo — URDF inertia regression coverage across recompilation and XML round trips" title="URDF inertia regression coverage across recompilation and XML round trips" /></a>
+<a href="https://github.com/PixarAnimationStudios/OpenUSD/commit/581fa24e8c887346f14e7edb5f3e88fb1fe33372"><img src="./assets/generated/ecosystem-openusd--8ac146740e1f.svg" width="126" height="58" alt="OpenUSD — Hydra scene-index prefixing for absolute and membership path expressions" title="Hydra scene-index prefixing for absolute and membership path expressions" /></a>
+<a href="https://github.com/ros2/rclcpp/pull/3294"><img src="./assets/generated/ecosystem-ros2--8ac146740e1f.svg" width="126" height="58" alt="ROS 2 — Wait-set ownership on failed removal" title="Wait-set ownership on failed removal" /></a>
+<a href="https://github.com/ros2/rviz/pull/1891"><img src="./assets/generated/ecosystem-rviz--8ac146740e1f.svg" width="126" height="58" alt="RViz — Keyboard event routing after native render-window interaction" title="Keyboard event routing after native render-window interaction" /></a>
+<a href="https://github.com/ros-perception/point_cloud_transport/pull/198"><img src="./assets/generated/ecosystem-ros-perception--8ac146740e1f.svg" width="126" height="58" alt="ROS Perception — Caller transport defaults and existing parameter declarations" title="Caller transport defaults and existing parameter declarations" /></a>
 </p>
 <!-- IMPACT:END -->
 
